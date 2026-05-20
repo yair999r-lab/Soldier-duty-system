@@ -1,0 +1,143 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="‫עמוד-1‬" id="FhAc64zo7Pg0NEPvcFy5">
+    <mxGraphModel dx="1373" dy="1872" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-3" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-5" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="323" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-7" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-11" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-13" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-12" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-16" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="תפריט" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-46" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-2" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="עדכון תורנות" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-40" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-39" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="-40" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="הוספת חייל" vertex="1">
+          <mxGeometry height="80" width="80" x="460" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-41" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-39" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="-70" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="הסרת חייל" vertex="1">
+          <mxGeometry height="80" width="80" x="369" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-47" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-44" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-10" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="הוספת תורנות" vertex="1">
+          <mxGeometry height="80" width="80" x="460" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-45" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="501" />
+            </Array>
+            <mxPoint x="320" y="401" as="sourcePoint" />
+            <mxPoint x="355" y="501" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="צפייה תורנות" vertex="1">
+          <mxGeometry height="80" width="80" x="280" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="צפייה בחיילים" vertex="1">
+          <mxGeometry height="80" width="80" x="283" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-43" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="הודעת הצלחה\כשלון" vertex="1">
+          <mxGeometry height="80" width="80" x="540" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-38" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-35" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="הצגת הבחירה" vertex="1">
+          <mxGeometry height="80" width="80" x="180" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-37" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-4" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.735;entryY=0.103;entryDx=0;entryDy=0;entryPerimeter=0;" target="bQ6DbEeW1eS-H4PIjL-J-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="170" as="sourcePoint" />
+            <mxPoint x="130" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-42" edge="1" parent="1" source="bQ6DbEeW1eS-H4PIjL-J-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bQ6DbEeW1eS-H4PIjL-J-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-39" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="חיפוש החייל" vertex="1">
+          <mxGeometry height="80" width="120" x="520" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-44" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="מציאת חייל" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-48" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;exitX=0.133;exitY=0.963;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="226" y="539" />
+            </Array>
+            <mxPoint x="366.96000000000004" y="537.04" as="sourcePoint" />
+            <mxPoint x="221" y="281" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bQ6DbEeW1eS-H4PIjL-J-49" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="bQ6DbEeW1eS-H4PIjL-J-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="540" />
+            </Array>
+            <mxPoint x="450" y="540" as="sourcePoint" />
+            <mxPoint x="610" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
