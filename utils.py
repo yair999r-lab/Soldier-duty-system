@@ -126,7 +126,7 @@ def soldier_has_duty(soldier: dict, duty_name: str) -> bool:
     הפרדה של הלוגיקה למקום אחד.
     פונקציות validation מחזירות bool ולא זורקות exceptions.
     """
-    pass
+    return find_duty_by_name(soldier["duties"], duty_name)
 
 
 def is_valid_day(day: str) -> bool:
@@ -150,6 +150,7 @@ def is_valid_day(day: str) -> bool:
     בעתיד אפשר לשנות את הימים החוקיים במקום אחד.
     פונקציות validation מחזירות bool ולא זורקות exceptions.
     """
-    pass
+    list_of_days = ["sunday", "monday", "tuesday", "wednesday", "thursday"]
+    return day.lower() in list_of_days
 
 
