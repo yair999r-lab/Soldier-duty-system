@@ -69,7 +69,20 @@ def update_duty_status(soldier_id: int, duty_name: str, new_status: str) -> None
     מבצעת בדיקות ומעדכנת את הסטטוס.
     זורקת exceptions במקרה של שגיאה במקום להחזיר False.
     """
-    pass
+    soldier = find_soldier_by_id(soldier_id)
+    if not soldier:
+        raise KeyError
+
+    duty = find_duty_by_name(soldier["dutys"], duty_name)
+    if not duty:
+        raise KeyError
+
+    status = is_valid_status(new_status)
+    if not status:
+        raise ValueError
+
+    duties["status"] = new_status
+    return
 
 
 def get_soldier_duties(soldier_id: int) -> list:
