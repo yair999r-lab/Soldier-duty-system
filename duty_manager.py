@@ -106,6 +106,10 @@ def get_soldier_duties(soldier_id: int) -> list:
     מפרידה בין הנתונים לבין הגישה אליהם.
     זורקת exception אם החייל לא קיים (במקום להחזיר רשימה ריקה).
     """
-    pass
+    soldier = find_duty_by_name(soldier_id)
+    if not soldier:
+        raise KeyError
+    
+    return soldier["duties"]
 
 
