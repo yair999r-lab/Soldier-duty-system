@@ -51,7 +51,9 @@ def find_duty_by_name(duties: list, duty_name: str) -> dict | None:
     הפרדה של לוגיקת החיפוש למקום אחד.
     מחזירה None במקום לזרוק exception - מאפשרת גמישות.
     """
-    pass
+    for duty in duties:
+        if duty == duty_name:
+            return duty
 
 
 def is_valid_status(status: str) -> bool:
