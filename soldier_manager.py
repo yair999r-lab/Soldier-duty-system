@@ -3,6 +3,9 @@
 # אחריות: לוגיקה עסקית של ניהול חיילים
 # ============================================================================
 
+from data import list_of_soldirs
+from utils import is_valid_name
+
 def add_soldier(soldier_id: int, name: str) -> None:
     """
     מוסיפה חייל חדש למערכת.
@@ -26,7 +29,18 @@ def add_soldier(soldier_id: int, name: str) -> None:
     לא מטפלת בקלט/פלט - רק בלוגיקה.
     זורקת exceptions במקרה של שגיאה במקום להחזיר False.
     """
-    pass
+    soldier = is_valid_name(name)
+    
+    for sold in list_of_soldirs:
+        if sold["id"] == soldier_id or not soldier:
+            raise ValueError
+
+    return list_of_soldirs.append({"id": id, "name": name, "duties": []})
+
+    
+    
+    
+
 
 
 def remove_soldier(soldier_id: int) -> None:
@@ -49,7 +63,13 @@ def remove_soldier(soldier_id: int) -> None:
     מבצעת בדיקת קיום ומסירה מהנתונים.
     זורקת exception במקרה שהחייל לא קיים.
     """
-    pass
+    for soldir in list_of_soldirs:
+        if soldier_id == soldir["id"]:
+            list_of_soldirs.remove(soldir)
+            return
+    else:
+        raise KeyError
+        
 
 
 def get_all_soldiers() -> list:
