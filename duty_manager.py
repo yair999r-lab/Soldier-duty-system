@@ -3,6 +3,9 @@
 # אחריות: לוגיקה עסקית של ניהול תורנויות
 # ============================================================================
 
+from data import list_of_soldirs
+from utils import is_valid_day, is_valid_status, find_soldier_by_id, find_duty_by_name, soldier_has_duty
+
 def add_duty_to_soldier(soldier_id: int, duty_name: str, day: str) -> None:
     """
     מוסיפה תורנות חדשה לחייל.
@@ -27,7 +30,19 @@ def add_duty_to_soldier(soldier_id: int, duty_name: str, day: str) -> None:
     מבצעת בדיקות ומוסיפה תורנות לחייל.
     זורקת exceptions במקרה של שגיאה במקום להחזיר False.
     """
-    pass
+    soldier = find_soldier_by_id(id)
+    val_day = is_valid_day(day)
+    
+    if not soldier:
+        raise KeyError
+    
+    dutys = soldier_has_duty(soldier, duty)
+
+    if dutys or not val_day:
+        raise ValueError
+    
+    soldier["duties"].append({"name": duty_name, "day": day})
+    return 
 
 
 def update_duty_status(soldier_id: int, duty_name: str, new_status: str) -> None:
