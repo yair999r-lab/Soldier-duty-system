@@ -3,6 +3,9 @@
 # אחריות: פונקציות עזר שחוזרות על עצמן
 # ============================================================================
 
+
+from data import soldiers_data
+
 def find_soldier_by_id(soldier_id: int) -> dict | None:
     """
     מחפשת חייל לפי id ומחזירה אותו.
@@ -23,7 +26,9 @@ def find_soldier_by_id(soldier_id: int) -> dict | None:
     יש פונקציה אחת שעושה את זה.
     מחזירה None במקום לזרוק exception - מאפשרת גמישות.
     """
-    pass
+    for soldier in soldiers_data:
+        if soldier["id"] == soldier_id:
+            return soldier
 
 
 def find_duty_by_name(duties: list, duty_name: str) -> dict | None:
